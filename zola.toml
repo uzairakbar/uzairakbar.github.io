@@ -36,7 +36,7 @@ menu = [
 ]
 links = [
   { name = "GitHub", url = "https://github.com/uzairakbar", icon = "github" },
-  { name = "Scholar", url = "https://scholar.google.de/citations?user=fh3DqPAAAAAJ&hl", icon = "scholar" },
+  { name = "Scholar", url = "https://scholar.google.com/citations?user=fh3DqPAAAAAJ", icon = "scholar" },
   { name = "LinkedIn", url = "https://www.linkedin.com/in/uzair25/", icon = "linkedin" },
   { name = "Twitter", url = "https://x.com/uzairakbar25", icon = "twitter" },
   { name = "YouTube", url = "https://www.youtube.com/@CalisthenicsLog", icon = "youtube", bio = false },
