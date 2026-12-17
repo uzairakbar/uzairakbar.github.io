@@ -1,6 +1,10 @@
 [[news]]
+date = 2026-12-17
+text = "[Paper](https://arxiv.org/abs/2610.09230) accepted @ [ICLR 2027](https://openreview.net/forum?id=OeK46xQ84V)!"
+
+[[news]]
 date = 2026-11-17
-text = "[Talk](https://youtu.be/EunK50HF0tU) at [ML Student Seminar](https://sites.google.com/view/ml-student-seminar/) @ Georgia Tech."
+text = "[Talk](https://youtu.be/EunK50HF0tU) @ Georgia Tech [ML Student Seminar](https://sites.google.com/view/ml-student-seminar/)."
 
 [[news]]
 date = 2026-10-06
@@ -8,16 +12,20 @@ text = "New preprint: [Symmetry-Informed Causal Partial Identification](https://
 
 [[news]]
 date = 2026-08-21
-text = "[Workshop paper](https://openreview.net/forum?id=eENswma7t9) accepted at [Causality for Decision Making](https://sites.google.com/view/uai-workshop-2026/home) @ UAI 2026."
+text = "[Workshop paper](https://openreview.net/forum?id=eENswma7t9) accepted @ UAI 2026 [Causality for Decision Making](https://sites.google.com/view/uai-workshop-2026/home)."
 
 [[news]]
 date = 2026-07-14
-text = "Released [DeepRacer Gym](https://uzairakbar.com/deepracer), a Gymnasium wrapper for the [AWS DeepRacer](https://aws.amazon.com/deepracer/) simulator."
+text = "Released [DeepRacer Gym](https://uzairakbar.com/deepracer), a Gymnasium wrapper for [AWS DeepRacer](https://aws.amazon.com/deepracer/)."
 
 [[news]]
 date = 2025-12-12
 text = "Completed my MSCS @ Georgia Tech!"
 
 [[news]]
+date = 2025-09-22
+text = "[Workshop paper](https://openreview.net/forum?id=SZqQoSLsOh) accepted @ NeurIPS 2025 [Symmetry and Geometry in Neural Representations](https://www.neurreps.org/)."
+
+[[news]]
 date = 2025-09-18
-text = "[Paper](https://uzairakbar.com/causal-data-augmentation/) accepted as spotlight @ NeurIPS 2025!"
+text = "[Paper](https://uzairakbar.com/causal-data-augmentation/) accepted as spotlight @ [NeurIPS 2025](https://openreview.net/forum?id=C1LVIInfZO)!"
